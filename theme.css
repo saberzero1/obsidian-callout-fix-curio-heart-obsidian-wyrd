@@ -69,7 +69,7 @@ body {
   --accent-h: 270;
   --accent-s: 65%;
   --accent-l: 58.8%;
-  --wyrd-base-50-rgb: 128, 117, 138;
+  --wyrd-base-50-rgb: rgb(128, 117, 138);
   --wyrd-base-00: hsl(270, 10%, 12.5%);
   --wyrd-base-10: hsl(270, 10%, 15%);
   --wyrd-base-20: hsl(270, 10%, 17.5%);
@@ -82,25 +82,25 @@ body {
   --wyrd-base-90: hsl(270, 10%, 77.5%);
   --wyrd-base-95: hsl(270, 10%, 80%);
   --wyrd-base-100: hsl(270, 10%, 82.5%);
-  --wyrd-red-rgb: 228, 18, 88;
+  --wyrd-red-rgb: rgb(228, 18, 88);
   --wyrd-red-dark: hsl(340, 85%, 38.3%);
   --wyrd-red: hsl(340, 85%, 48.3%);
   --wyrd-red-light: hsl(340, 85%, 58.3%);
-  --wyrd-orange-rgb: 236, 109, 19;
+  --wyrd-orange-rgb: rgb(236, 109, 19);
   --wyrd-orange-dark: hsl(25, 85%, 40%);
   --wyrd-orange: hsl(25, 85%, 50%);
   --wyrd-orange-light: hsl(25, 85%, 60%);
-  --wyrd-yellow-rgb: 255, 157, 0;
+  --wyrd-yellow-rgb: rgb(255, 157, 0);
   --wyrd-yellow-dark-rgb: 204, 126, 0;
   --wyrd-yellow-light-rgb: 255, 177, 51;
   --wyrd-yellow-dark: hsl(37, 100%, 40%);
   --wyrd-yellow: hsl(37, 100%, 50%);
   --wyrd-yellow-light: hsl(37, 100%, 60%);
-  --wyrd-green-rgb: 51, 138, 7;
+  --wyrd-green-rgb: rgb(51, 138, 7);
   --wyrd-green-dark: hsla(100, 90%, 23.5%);
   --wyrd-green: hsla(100, 90%, 33.5%);
   --wyrd-green-light: hsla(100, 90%, 43.5%);
-  --wyrd-teal-rgb: 0, 184, 122;
+  --wyrd-teal-rgb: rgb(0, 184, 122);
   --wyrd-teal-dark: hsl(160, 100%, 26%);
   --wyrd-teal: hsl(160, 100%, 36%);
   --wyrd-teal-light: hsl(160, 100%, 46%);
@@ -108,19 +108,19 @@ body {
   --wyrd-cyan-dark: hsla(175, 100%, 40%);
   --wyrd-cyan: hsla(175, 100%, 50%);
   --wyrd-cyan-light: hsla(175, 100%, 60%);
-  --wyrd-blue-rgb: 0, 153, 184;
+  --wyrd-blue-rgb: rgb(0, 153, 184);
   --wyrd-blue-dark: hsl(190, 100%, 16%);
   --wyrd-blue: hsl(190, 100%, 26%);
   --wyrd-blue-light: hsl(190, 100%, 36%);
-  --wyrd-indigo-rgb: 94, 51, 204;
+  --wyrd-indigo-rgb: rgb(94, 51, 204);
   --wyrd-indigo-dark: hsl(257, 60%, 40%);
   --wyrd-indigo: hsl(257, 60%, 50%);
   --wyrd-indigo-light: hsl(257, 60%, 60%);
-  --wyrd-purple-rgb: 150, 82, 218;
+  --wyrd-purple-rgb: rgb(150, 82, 218);
   --wyrd-purple-dark: hsl(270, 65%, 48.8%);
   --wyrd-purple: hsl(270, 65%, 58.8%);
   --wyrd-purple-light: hsl(270, 65%, 68.8%);
-  --wyrd-pink-rgb: 223, 18, 120;
+  --wyrd-pink-rgb: rgb(223, 18, 120);
   --wyrd-pink-dark: hsl(330, 85%, 37.2%);
   --wyrd-pink: hsl(330, 85%, 47.2%);
   --wyrd-pink-light: hsl(330, 85%, 57.2%);
@@ -539,7 +539,7 @@ h3::before,
 
 .theme-light,
 .theme-dark {
-  --text-highlight-bg: rgba(var(--wyrd-yellow-rgb), 0.7);
+  --text-highlight-bg: color-mix(in srgb, var(--wyrd-yellow-rgb) 70%, transparent);
   --text-highlight-bg-active: rgba(var(--wyrd-yellow-light-rgb), 0.8);
 }
 
